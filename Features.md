@@ -1,0 +1,4 @@
+- Visit home is successful
+- Visit home has link to jquery js file
+- Visit home has link to semantic js file
+- Visit home has link to semantic css file
