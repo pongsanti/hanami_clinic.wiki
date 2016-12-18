@@ -5,5 +5,5 @@
 - Visit home has link to semantic css file
 
 ## Clients
-- Users can create a client
-- Users can view clients
+- Users visit new client page successfully
+- Users visit clients index page succesfully
